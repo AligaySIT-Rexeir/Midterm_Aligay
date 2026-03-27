@@ -1,0 +1,98 @@
+header > h1 {
+    text-align: center;
+}
+nav 
+{
+    background-color: black;
+}
+nav > ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    justify-content: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#b1:hover {
+    background-color:   gray;
+}
+#b1:active {
+    background-color: aliceblue;
+}
+#b1 {
+    font-size: 1.1rem;
+    border: 0px;
+    background-color: black;
+    border-radius: 0px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: white;
+}
+#b2:hover {
+    background-color:   gray;
+}
+#b2:active {
+    background-color: aliceblue;
+}
+#b2 {
+    font-size: 1.1rem;
+    border: 0px;
+    background-color: black;
+    border-radius: 0px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: white;
+}
+#b3:hover {
+    background-color:   gray;
+}
+#b3:active {
+    background-color: aliceblue;
+}
+#b3 {
+    font-size: 1.1rem;
+    border: 0px;
+    background-color: black;
+    border-radius: 0px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: white;
+}
+#b4:hover {
+    background-color:   gray;
+}
+#b4:active {
+    background-color: aliceblue;
+}
+#b4 {
+    font-size: 1.1rem;
+    border: 0px;
+    background-color: black;
+    border-radius: 0px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: white;
+}
+#myimage {
+    border-radius: 50px;
+}
+.Box {
+    display: flex;
+    gap: 40px;
+    background:white;
+    width:70%;
+    margin:50px auto;
+    padding:20px;
+    border-radius:10px;
+    justify-content: center;
+    flex: 1;
+}
+.Content {
+    font-style: Tahoma;
+    text-align: justify;
+}
+body {
+    height: 100vh;
+    overflow: hidden;
+}
